@@ -5,3 +5,4 @@ modulo02kafka/
 node_modules/
 
 *.json
+*.js
